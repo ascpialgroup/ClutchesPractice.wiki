@@ -14,4 +14,15 @@ This page is not a tutorial for YAML language. If you want to learn YAML basics,
 * **cancel-weather-changes** : Boolean : If we need to cancel each weather changes.
 * **jump-force** : Decimal number : The jump force applied for knockback.
 * **knockback-force** : Decimal number : The knockback force applied for knockback.
+* **clutch-block** : Block: The block that is given to the player to clutch.
+* **clutch-blocks-amount** : Number: The number of blocks that are given to the player to clutch.
 * **blocks-allowed** : Number : The radius of the zone centered on the spawn where you can't place blocks.
+* **command-to-exec-joining** : List : Commands to execute when the player join active worlds.
+* **command-to-exec-leaving** : List : Commands to execute when the player leave active worlds.
+
+# Messages
+You can translate every messages that are after the **Messages** commentary.
+
+# Spawning helpers ( aka armor stands )
+You can use the **summonhelper** command to summon an helper at your location.
+You can remove the helper in creative mode and when operator.
