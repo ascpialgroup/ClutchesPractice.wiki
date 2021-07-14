@@ -19,6 +19,8 @@ This page is not a tutorial for YAML language. If you want to learn YAML basics,
 * **blocks-allowed** : Number : The radius of the zone centered on the spawn where you can't place blocks.
 * **command-to-exec-joining** : List : Commands to execute when the player join active worlds.
 * **command-to-exec-leaving** : List : Commands to execute when the player leave active worlds.
+* **command-to-exec-leaving** : List : Commands to execute when the player leave active worlds.
+* **prevent-item-dropping** : Boolean : If we deny players to drop items. Only operators can bypass this parameter.
 
 # Messages
 You can translate every messages that are after the **Messages** commentary.
