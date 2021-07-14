@@ -25,6 +25,8 @@ This page is not a tutorial for YAML language. If you want to learn YAML basics,
 # Messages
 You can translate every messages that are after the **Messages** commentary.
 
-# Spawning helpers ( aka armor stands )
-You can use the **summonhelper** command to summon an helper at your location.
-You can remove the helper in creative mode and when operator.
+# Commands
+The main command of this plugin is **clutchespractice** or **clp**.
+This command have some options:
+* help : Show the help message that lists commands available
+* summonhelper Summon an helper ( armor stand )
